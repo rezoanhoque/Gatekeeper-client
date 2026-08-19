@@ -1,0 +1,4 @@
+# The repository root ignores any directory named "logs". Research run logs are
+# provenance for this registry, so the scaffold directory is kept tracked here.
+!**/code/logs/
+!**/code/logs/.gitkeep
